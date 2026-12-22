@@ -39,8 +39,8 @@ An intelligent document analysis tool built with Next.js that helps legal profes
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd visualcare
+   git clone https://github.com/AbdulRehmanMehar/AI-Legal-Document-Analyzer-POC.git
+   cd AI-Legal-Document-Analyzer-POC
    ```
 
 2. **Install dependencies**
